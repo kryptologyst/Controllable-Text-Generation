@@ -1,0 +1,29 @@
+model:
+  model_name: "gpt2"
+  device: "auto"
+  use_pipeline: true
+  max_length: 100
+  min_length: 20
+  temperature: 0.8
+  top_p: 0.9
+  top_k: 50
+  num_return_sequences: 1
+  do_sample: true
+  pad_token_id: null
+  eos_token_id: null
+
+dataset:
+  num_samples: 1000
+  samples_per_combination: 50
+  seed: 42
+  topics: null
+  data_dir: "data"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_path: null
+  console_output: true
+
+debug: false
+cache_dir: "cache"
